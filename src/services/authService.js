@@ -3,7 +3,7 @@ import apiClient from './api';
 const login = async (username, password) => {
   try {
     const response = await apiClient.post('/api/auth/login', {
-      username,
+      userName: username,
       password,
     });
     if (response.data && response.data.data.token) {
